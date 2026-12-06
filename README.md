@@ -48,6 +48,7 @@ This list covers the best skills, resources, and tools across the ecosystem.
 
 - [frontend-design](https://www.agensi.io/skills/frontend-design) — Component generation, CSS styling, accessibility checks, and design system workflows.
 - [Best Frontend Skills for Claude Code](https://www.agensi.io/learn/best-claude-code-frontend-skills) — Roundup of frontend development skills.
+- [Giky category merchandising banner](https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-category-banner) — Plans a category-page visual and placement-safe crop with a free-to-read source and paid generation after approval.
 
 ### Documentation
 
