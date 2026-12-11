@@ -67,6 +67,7 @@ This list covers the best skills, resources, and tools across the ecosystem.
 
 ### Data Engineering
 
+- [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) — Research eBay sold and active listings and item details for resale comparisons (free MIT skill, SoldFetch API key required, 100 free units).
 - Skills for databases, data pipelines, ETL, SQL optimization, and data modeling on [Agensi Data Engineering](https://www.agensi.io/skills/data-engineering).
 
 ### API Development
