@@ -59,6 +59,7 @@ This list covers the best skills, resources, and tools across the ecosystem.
 - [git-commit-writer](https://www.agensi.io/skills/git-commit-writer) — Writes conventional commit messages from staged changes. Detects type, scope, and breaking changes. Free.
 - [pr-description-writer](https://www.agensi.io/skills/pr-description-writer) — Writes pull request descriptions from branch diffs. Covers what changed, why, and what to test. Free.
 - [changelog-generator](https://www.agensi.io/skills/changelog-generator) — Generates changelogs from commit history following Keep a Changelog format.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ### Productivity
 
