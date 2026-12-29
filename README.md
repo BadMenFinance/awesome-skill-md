@@ -36,6 +36,7 @@ This list covers the best skills, resources, and tools across the ecosystem.
 ### Testing & QA
 
 - [Best Testing & QA Skills for Claude Code](https://www.agensi.io/learn/best-claude-code-testing-skills) — Roundup of the top testing skills with comparisons.
+- [juzi-regression](https://github.com/shenbushou/juzi_bridge/tree/main/skills/juzi-regression) — Checks a bug fix against the original tests and a second input chosen to expose hardcoded assumptions (free).
 - Skills for unit testing, integration testing, E2E testing, and coverage analysis on [Agensi Testing & QA](https://www.agensi.io/skills/testing-qa).
 
 ### DevOps & Deployment
